@@ -1,0 +1,154 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a; /* Azul escuro elegante */
+    color: #f8fafc; /* Texto claro */
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    margin-bottom: 40px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 20px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar-placeholder {
+    width: 70px;
+    height: 70px;
+    background-color: #3b82f6; /* Azul destaque */
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+h1 {
+    font-size: 28px;
+    color: #ffffff;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* Cards de Conteúdo */
+.card {
+    background-color: #1e293b; /* Fundo do card ligeiramente mais claro */
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    border: 1px solid #334155;
+}
+
+h2 {
+    font-size: 20px;
+    color: #3b82f6;
+    margin-bottom: 15px;
+    border-left: 4px solid #3b82f6;
+    padding-left: 10px;
+}
+
+p {
+    color: #cbd5e1;
+}
+
+/* Selos (Badges) */
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.badge {
+    background-color: #334155;
+    color: #f1f5f9;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Experiências (Timeline) */
+.timeline-item {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #334155;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.company {
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Botões de Contato */
+.contact-section {
+    text-align: center;
+}
+
+.contact-section p {
+    margin-bottom: 20px;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.btn-linkedin { background-color: #0077b5; color: white; }
+.btn-github { background-color: #24292e; color: white; border: 1px solid #444; }
+.btn-whatsapp { background-color: #25d366; color: white; }
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 40px;
+}
